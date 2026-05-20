@@ -1,3 +1,4 @@
+@import url('services.css');
 :root{
     --main_color: #2E4F21;
     --second-backgroud: #d2f8dc;
@@ -57,7 +58,7 @@ body{
     background-color: var(--alternative-text);
     color: var(--main_color);
 }
-.main_block{
+.main__block{
     flex: 1 1 auto;
 }
 
@@ -69,7 +70,9 @@ body{
 }
 .world__img img{
     width: 100%;
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     object-fit: cover;
 }
 .title__body{
@@ -374,6 +377,7 @@ body{
 
 .background img{
         width: 100%;
+        min-height: 250px;
 }
 
 /* Benefits Section*/
@@ -434,6 +438,9 @@ body{
     .benefits__container{
         padding-inline: 40px;
     }
+    .background img{
+        max-height: 533px;
+}
 }
 @media (min-width:1280px){
     .benefits__item{
@@ -450,6 +457,9 @@ body{
        .benefits__header{
         padding-block-end: 160px;
     }
+        .background img{
+        max-height: 600px;
+}
 }
 
 /*CTA section*/
@@ -474,11 +484,18 @@ body{
     border-radius: 20px;
 }
 .cta__title {
-     color: var(--alternative-text);
+    color: var(--alternative-text);
+    padding-block-start: 16px;
 }
 .cta__description {
      color: var(--alternative-text);
-     padding-block: 20px;
+}
+.learn_button{
+    background-color: var(--alternative-text);
+    padding: 12px;
+    color: var(--main_color);
+    border-radius: 51.57px;
+    margin-block-start: 40px;
 }
 @media(min-width:799px){
     .cta__container{
