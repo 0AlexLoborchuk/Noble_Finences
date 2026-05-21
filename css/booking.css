@@ -1,0 +1,35 @@
+.booking__section{
+	padding-block: 80px;
+	padding-inline: 16px;
+}
+.booking__subscription{
+	padding-block-start: 24px;
+	padding-block-end: 50px;
+	 font-size: 16px;
+    line-height: 1.1;
+    letter-spacing: -0.45%;
+}
+.booking__block{
+	flex: 1 1 auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: var(--second-backgroud);
+}
+
+@media (min-width: 799px){
+	.booking__section{
+		display: flex;
+		flex-direction: row;
+		gap:32px;
+		padding-inline: 40px;
+	}
+	.clock__img{
+		padding-block-start: 40px;
+	}
+}
+@media (min-width: 1279px){
+	.booking__section{
+		gap:100px;
+	}
+}
