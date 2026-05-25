@@ -25,7 +25,7 @@
 	 align-items: center;
 	 text-align: center;
 }
-@media(min-width:799px){
+@media(min-width:798.99px){
     .cta__container{
         display: flex;
         flex-direction: row-reverse;
@@ -42,4 +42,79 @@
 	 .calculate__body{
 		flex-basis: 50%;
 	 }
+}
+
+/* Section How It works*/
+
+.howitworks__container {
+    padding-block: 120px;
+    padding-inline: 24px;
+}
+.howitworks__head{
+    padding-block-end: 100px;
+    margin-block-end: 20px;
+}
+.howitworks__undertitle {
+}
+.howitworks__title {
+    padding-block-start: 28px;
+}
+
+
+.howitworks__subtitle {
+    padding-block-start: 28px;
+}
+.howitworks__list {
+    counter-reset: item;
+}
+.howitworks__item::before{
+    content: counter(item);
+    counter-increment: item;
+    font-size: 112px;
+    line-height: 1.05;
+    letter-spacing: -4.5%;
+    color:var(--accent-two);
+    margin-block-end: 40px;
+    margin-left: -24px;
+    font-weight: 200;
+}
+.howitworks__item {
+    padding: 24px;
+}
+.imagewrapper {
+    padding-block-start: 70px;
+    text-align: center;
+}
+.imageHowItWork{
+    object-fit: cover;
+    width: 100%;
+}
+.howitworksTitle{
+    font-size: 28px;
+    line-height: 1.05;
+    letter-spacing: -4.5%;
+}
+
+@media (min-width: 798.99px){
+    .howitworks__container {
+        padding-inline: 80px;
+    }
+    .howitworks__item {
+        padding-block-end: 80px;
+    }
+    .howitworksTitle{
+        font-size: 34px;
+    }
+        .howitworks__item::before{
+        font-size: 152px;
+    }
+
+}
+@media (min-width: 1278.99px){
+    .howitworksTitle{
+        font-size: 40px;
+    }
+    .howitworks__item::before{
+        font-size: 192.93px;
+    }
 }
