@@ -1,6 +1,6 @@
 .services__section{
 	background-color: var(--alternative-text);
-	  padding-inline: 68px;
+	padding-inline: 68px;
     padding-block: 40px;
 }
 @media (min-width:799px){
@@ -8,9 +8,13 @@
         display: flex;
         flex-direction: row-reverse;
         justify-content: space-between;
+        align-items: center;
         gap: 80px;
         padding-block: 100px;
         padding-inline: 40px;
+    }
+    .services__section div{
+        flex: 1 1 50%;
     }
 }
 .calculate__body {
@@ -49,6 +53,8 @@
 .howitworks__container {
     padding-block: 120px;
     padding-inline: 24px;
+    border-bottom: 1px solid gray;
+    box-shadow: 1px 2px 4px var(--main_color);
 }
 .howitworks__head{
     padding-block-end: 100px;
@@ -116,5 +122,87 @@
     }
     .howitworks__item::before{
         font-size: 192.93px;
+        margin-right: 150px;
+    }
+    .howitworks__item{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap:70px;
+        padding-block-end: 20px;
+    }
+    .howitworks__item div{
+        flex: 1 1 30%;
+    }
+    .imagewrapper {
+        padding-block-start: 0px;
+    }
+    .imageHowItWork{
+        width: 99.12%;
+    }
+}
+
+/*Philosophy section*/
+.philosophy__container {
+    margin-block: 80px;
+    margin-inline: 24px;
+    text-align: center;
+}
+.philosophy__undertitle {
+    font-size: 12px;
+    line-height: 1.1;
+    letter-spacing: -4.5%;
+    font-weight: 500;
+    margin-block-end: 28px;
+
+}
+.philosophy__title {
+    padding-block-end: 50px;
+    margin-block-end: 20px;
+}
+.philosophy__list {
+     counter-reset: phylosophyItem;
+}
+.philosophy__item {
+   display: flex;
+   flex-direction: column;
+   padding-block: 60px;
+   padding-inline: 24px;
+   background-color: var(--second-backgroud);
+   border-radius: 20px;
+   margin-block: 20px;
+   font-size: 22px;
+   line-height: 1.05;
+   letter-spacing: -4.5%;
+}
+.philosophy__item::before{
+    content: counter(phylosophyItem, decimal-leading-zero);
+    counter-increment: phylosophyItem;
+    font-size: 15px;
+    letter-spacing: -2%;
+    color:var(--accent-two);
+    margin-block-end: 40px;
+
+    font-weight: 500;
+}
+@media (min-width: 798.99px){
+    .philosophy__container {
+        margin-inline: 40px;
+    }
+    .philosophy__item {
+        font-size: 26px;
+        padding-inline: 40px;
+    }
+
+}
+@media (min-width: 1278.99px){
+    .philosophy__container {
+        margin-block: 100px;
+        margin-inline: 150px;
+    }
+    .philosophy__item {
+        font-size: 30px;
+        padding-inline: 100px;
+        padding-block: 60px;
     }
 }
